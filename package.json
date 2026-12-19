@@ -1,0 +1,23 @@
+{
+  "name": "sep-tools-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend",
+    "e2e"
+  ],
+  "scripts": {
+    "dev": "bash -c 'trap \"kill 0\" EXIT INT TERM; npm run dev:backend & npm run dev:frontend & wait'",
+    "start": "npm run build && SERVE_STATIC=true node backend/dist/server.js",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "typecheck:backend": "npm --workspace=backend run typecheck",
+    "test:backend": "npm --workspace=backend test",
+    "build:backend": "npm --workspace=backend run build",
+    "build:frontend": "npm --workspace=frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test:e2e": "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm --workspace=e2e test"
+  }
+}
