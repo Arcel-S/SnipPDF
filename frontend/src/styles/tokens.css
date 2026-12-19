@@ -1,0 +1,45 @@
+:root {
+  /* Archival Printmaker's Folio — Palette */
+  --bg-paper: #f5f0e6;
+  --bg-surface: #fbf8f1;
+  --bg-recessed: #ede6d8;
+  --bg-sheet: #ffffff;
+
+  --ink-primary: #171614;
+  --ink-muted: #5c574f;
+  --ink-subtle: #827b70;
+
+  --accent-press: #c83e2b;
+  --accent-press-hover: #ad3120;
+  --accent-press-soft: rgba(200, 62, 43, 0.1);
+  --accent-press-ring: rgba(200, 62, 43, 0.35);
+
+  --rule-hairline: #d8d0c2;
+  --rule-strong: #171614;
+
+  --status-ok: #215737;
+  --status-ok-bg: #eaf3ed;
+  --status-ok-border: #b6d6c2;
+
+  --status-error: #a62619;
+  --status-error-bg: #fbece9;
+  --status-error-border: #eab9b2;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Elevation */
+  --shadow-sheet: 0 14px 34px -14px rgba(23, 22, 20, 0.22), 0 2px 6px rgba(23, 22, 20, 0.08);
+  --shadow-thumb: 0 2px 6px rgba(23, 22, 20, 0.08);
+
+  /* Motion */
+  --ease-press: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-enter: 260ms;
+
+  /* Radii */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+}
